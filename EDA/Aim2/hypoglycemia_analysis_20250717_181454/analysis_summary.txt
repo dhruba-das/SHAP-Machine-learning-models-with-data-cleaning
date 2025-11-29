@@ -1,0 +1,53 @@
+
+HYPOGLYCEMIA PATTERN ANALYSIS SUMMARY REPORT
+Generated on: 2025-07-17 18:14:58
+=================================================================
+
+DATASET OVERVIEW
+- Total hypoglycemia cases (2.2-4.0 mmol/L): 633
+- Percentage of all glucose tests: 2.08%
+- Average glucose level: 3.47 mmol/L
+- Analysis period: 2024-07-01 to 2025-06-30
+
+SEVERITY BREAKDOWN
+- Mild (3.1-4.0 mmol/L): 520 cases (82.1%)
+- Moderate (2.3-3.0 mmol/L): 106 cases (16.7%)
+- Severe (≤2.2 mmol/L): 7 cases (1.1%)
+
+KEY TEMPORAL PATTERNS
+- Peak hour: 6:00 (62 cases)
+- Peak day: Monday (116 cases)
+- Night cases (22:00-06:00): 149 (23.5%)
+- Weekend cases: 128 (20.2%)
+
+KEY LOCATION PATTERNS
+- Most affected location: STH WILLIAM GULL WARD (105 cases)
+- Most affected ward type: General Medicine (232 cases)
+- Medicine vs Surgery wards: 491 vs 142 cases
+
+DEMOGRAPHIC INSIGHTS
+- Mean age: 64.0 years
+- Most affected age group: 60-74 (219 cases)
+- Elderly patients (≥75): 190 (30.0%)
+
+CLINICAL RISK FACTORS
+- Patients with CKD (eGFR<60): 267 (42.3% of those with eGFR data)
+- High-risk patients: 126 (19.9%)
+
+PRIORITY INTERVENTIONS RECOMMENDED
+1. Enhanced monitoring during peak hours: 05:00-08:00
+2. Special protocols for General Medicine ward patients
+3. Increased vigilance for elderly patients (≥75 years)
+4. Night shift glucose monitoring protocols (22:00-06:00)
+5. Weekend care transition improvements
+6. Adjusted protocols for patients with kidney dysfunction
+7. Risk stratification at admission using age and eGFR criteria
+
+FILES GENERATED
+- 01_location_analysis.png
+- 02_temporal_analysis.png
+- 03_demographic_analysis.png
+- 04_clinical_markers_analysis.png
+- 05_advanced_pattern_analysis.png
+- 06_summary_dashboard.png
+- analysis_summary.txt (this file)

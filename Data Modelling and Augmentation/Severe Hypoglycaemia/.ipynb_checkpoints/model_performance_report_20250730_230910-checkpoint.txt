@@ -1,0 +1,45 @@
+Enhanced Model Performance Report
+============================================================
+
+Model: GluCORRECT_Enhanced_RandomForestClassifier
+Created: 2025-07-30T23:09:10.558047
+Version: 3.1_Enhanced
+SHAP Available: True
+
+Performance Metrics:
+--------------------
+AUC Score: 0.873
+Sensitivity (Recall): 0.390
+Specificity: 0.998
+Precision (PPV): 0.657
+NPV: 0.994
+Accuracy: 0.992
+F1 Score: 0.489
+Clinical Score: 0.510
+
+Training Information:
+--------------------
+Model Type: RandomForestClassifier
+Training Samples: 19,498
+Test Samples: 6,094
+Total Features: 67
+Synthetic Method: None
+Class Ratio: 102.2:1
+
+Top 15 Most Important Features:
+-----------------------------------
+ 1. Ward sub category                        0.0928
+ 2. Length_of_Stay_Hours                     0.0799
+ 3. HbA1c_Age_Risk                           0.0483
+ 4. eGFR_Age_Risk                            0.0421
+ 5. Ward                                     0.0392
+ 6. Ethnicity_Grouped                        0.0356
+ 7. Age                                      0.0312
+ 8. Age_Normalized                           0.0307
+ 9. Age_Cubed                                0.0303
+10. Last_eGFR_Numeric                        0.0301
+11. Episode_Count                            0.0301
+12. Age_Log                                  0.0299
+13. Episode_Log                              0.0299
+14. Time_Since_Last_Episode                  0.0298
+15. Age_Squared                              0.0293

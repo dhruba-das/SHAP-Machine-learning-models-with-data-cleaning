@@ -1,0 +1,68 @@
+GluCORRECT Recurrent Hypoglycemia Model Performance Report
+======================================================================
+
+Model: GluCORRECT_Recurrent_RandomForestClassifier
+Target: Recurrent_Hypoglycemia
+Created: 2025-07-31T00:40:16.545737
+Version: 3.1_Recurrent
+SHAP Available: True
+
+Performance Metrics for Recurrent Hypoglycemia Prediction:
+------------------------------------------------------------
+F1 Score: 0
+Precision: 0
+Recall: 0
+ROC AUC: 0
+Precision-Recall AUC: 0.937
+Matthews Correlation Coefficient: 0.033
+Balanced Accuracy: 0.520
+Geometric Mean: 0.365
+Quality Score: 0.497
+Optimal Threshold: 0.700
+
+Clinical Impact for Recurrent Prediction:
+----------------------------------------
+
+Training Information:
+--------------------
+Model Type: RandomForestClassifier
+Training Samples: 19,498
+Test Samples: 6,094
+Total Features: 80
+Synthetic Method: SMOTE(k_neighbors=3, random_state=42, sampling_strategy=0.4)
+Recurrence Rate (Train): 0.927
+Recurrence Rate (Test): 0.927
+
+Leakage Prevention:
+--------------------
+Removed features to prevent data leakage:
+• Glucose_Value
+• Glucose_Category
+• Glucose_Severity_Score
+• Glucose_Method
+• POCT_Method
+• Severe_Hypoglycemia
+• Hypoglycemia
+• Episode_Count
+• Multiple_Episodes
+• Episode_Number
+• Time_Since_Last_Episode
+• Length_of_Stay_Hours
+
+Top 15 Most Important Features for Recurrent Prediction:
+-------------------------------------------------------
+ 1. Hour_Cos                                      0.0803
+ 2. Gender_Cleaned                                0.0700
+ 3. Meal_Times                                    0.0690
+ 4. Stay_Duration_Category                        0.0593
+ 5. Hour_of_Day                                   0.0591
+ 6. Hour_Sin                                      0.0586
+ 7. Day_of_Week                                   0.0536
+ 8. Weekend_Risk                                  0.0529
+ 9. Is_Weekend                                    0.0519
+10. Night_Hours                                   0.0409
+11. Night_Shift_Hours                             0.0403
+12. Dawn_Phenomenon                               0.0281
+13. Ward                                          0.0231
+14. Weekday_Dawn                                  0.0204
+15. Early_Morning                                 0.0161
